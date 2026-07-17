@@ -33,7 +33,7 @@ public class ConsoleHelper {
         } else {
             newFileName = fileName + suffix;
         }
-        return parent.resolve(newFileName);
+        return parent.resolveSibling(newFileName);
     }
 }
 /*
